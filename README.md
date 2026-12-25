@@ -2,7 +2,7 @@
 
 Des outils pour les furries qui ne sont pas des professionnels et veulent organiser des événements et vendre leurs créations. Fur Suite installe, met à jour et ouvre les programmes de la suite, sous Windows.
 
-![Ouvrir, installer ou désinstaller les programmes de la suite](captures/accueil.png)
+![Ouvrir, installer, mettre à jour ou désinstaller les programmes de la suite](captures/accueil.png)
 
 *Tous les programmes au même endroit, avec leur version.*
 
@@ -22,8 +22,6 @@ Téléchargez `FurSuite-Installation-x.y.z.exe` dans la [dernière version](http
 ## Mises à jour
 
 Fur Suite regarde les versions publiées sur ces dépôts et propose celles qui sont plus récentes. La mise à jour automatique au démarrage est un choix, dans les paramètres.
-
-![Une mise à jour de FurCash est proposée](captures/mise-a-jour.png)
 
 *Une nouvelle version s'installe d'un clic sur « Mettre à jour ».*
 
